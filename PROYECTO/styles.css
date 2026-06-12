@@ -1,0 +1,132 @@
+:root {
+  --rojo-up: #9e1b32;
+  --azul-up: #002147;
+  --blanco: #ffffff;
+  --gris-claro: #f4f4f4;
+  --gris-oscuro: #333;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--gris-claro);
+  color: var(--gris-oscuro);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--azul-up);
+  color: var(--blanco);
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 2rem;
+}
+
+h1, h2, h3 {
+  margin-bottom: 1rem;
+}
+
+input, button {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: var(--rojo-up);
+  color: var(--blanco);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #7e1427;
+}
+
+.card {
+  background-color: var(--blanco);
+  border-left: 6px solid var(--azul-up);
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--gris-oscuro);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.actions .card {
+  flex: 1 1 300px;
+}
+
+.transferencias {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.transferencias li {
+  background-color: var(--blanco);
+  padding: 0.75rem;
+  border-left: 4px solid var(--rojo-up);
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+}
+
+.btn-volver {
+  margin-top: 2rem;
+  padding: 0.5rem 1rem;
+  background-color: #c8102e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-volver:hover {
+  background-color: #a00d24;
+}
+
+
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input, button {
+    font-size: 1rem;
+  }
+}

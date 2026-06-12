@@ -1,0 +1,5 @@
+2025-03-26 13:31:16,113 - INFO - División: 10 / 2 = 5.0
+2025-03-26 13:31:16,113 - ERROR - Error: División por cero no permitida
+2025-03-26 13:31:16,114 - INFO - Multiplicación: 4 * 3 = 12
+2025-03-26 13:31:16,114 - INFO - Resta: 5 - 3 = 2
+2025-03-26 13:31:16,114 - INFO - Suma: 3 + 2 = 5
